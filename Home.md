@@ -2,8 +2,8 @@
 ## Beschreibung ToolsLocker
 ## Benutzungsanleitung ToolsLocker
 
-Was ist der ToolsLocker?
+## Was ist der ToolsLocker?
 
 
 
-Anleitung ToolsLocker
+[zur Beschreibung](#was-ist-der-toolslocker)
