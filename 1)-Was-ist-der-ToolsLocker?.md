@@ -1,5 +1,5 @@
 Alle großen Maschinen im Makerspace weisen alle eine individuelle Zugangselektronik auf. Damit soll sicher gestellt werden, dass eine Nutzung nur nach Einweisung und Freigabe durch die Werkstattleitung möglich ist.
-So  
+
 Allerdings besitzen wir auch einige höherwertige Werkzeuge und Handmaschinen mit Zubehör die durch unsachgemäße Nutzung beschädigt und damit unbrauchbar werden. Diese Geräte sollen in Zukunft besser geschützt und die Nutzung aufgezeichnet werden. Da sollen bestimmte Handmaschinen/Werkzeuge nur noch durch erfahrene Mitglieder nutzbar sein.    
 
 Dies war die Geburtsstunde des ToolsLockers (oder auch 'TOLO'), einem Schrank mit insgesamt 10 Fächern - 2 davon mit doppelter Höhe. Die Türen der Fächer können nach Freigabe durch einen Administrator mittels des RFID-Chips geöffnet werden.
