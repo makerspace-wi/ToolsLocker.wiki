@@ -5,7 +5,7 @@ Voraussetzungen zur Nutzung des ToolsLocker sind:
 * Mitglied  ist momentan an keiner anderen Maschine 'eingeloggt'
 * Mitglied ist für die entsprechenden Fächer freigegeben
 
-## Einloggen (RFID-Lesegerät 'schläft' Display und Taster-LED ist dunkel, es leuchtet nur rote LED der RFID-Versorgung)
+## Einloggen (RFID-Lesegerät 'schläft' Display und Taster-LED ist dunkel, es leuchtet nur die rote LED der RFID-Versorgung)
 1. RFID-Chip langsam über dem Lesemodul hin und her bewegen, bis das RFID-Lesegerät aufwacht 
 2. wird eine gültige UID2 erkannt, schaltet die Taster-LED auf GRÜN und UID2, Datum, Uhrzeit & Hinweistext erscheinen auf dem Display
 3. Die Taster-LEDs links neben jeder Tür haben folgende Bedeutungen:
