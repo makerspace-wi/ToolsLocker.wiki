@@ -10,8 +10,8 @@ Voraussetzungen zur Nutzung des ToolsLocker sind:
 2. wird eine gültige UID2 erkannt, schaltet die Taster-LED auf GRÜN und UID2, Datum, Uhrzeit & Hinweistext erscheinen auf dem Display
 3. Die Taster-LEDs links neben jeder Tür haben folgende Bedeutungen:
    * _**aus**_ => Werkzeug/Maschine befindet sich im Fach
-   * _**an**_ => Fach ist für Benutzer gesperrt, da Werkzeug/Maschine bereits entnommen oder Mitglied nicht freigeschaltet für dieses Fach ist
-   * _**blinkt**_ => Inhalt wurde von gerade aktivem Mitglied entnommen
+   * _**an**_ => Fach ist für Benutzer gesperrt, da Werkzeug/Maschine bereits entnommen oder Mitglied für das Fach nicht freigeschaltet ist
+   * _**blinkt**_ => Inhalt wurde von aktivem Mitglied entnommen und kann zurückgelegt werden
 4. Taster an gewünschtem Fach drücken
    * Türe wird entriegelt und öffnet sich
    * Werkzeuge, Maschine und Zubehör bitte **komplett** entnehmen oder
