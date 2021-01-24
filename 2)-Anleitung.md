@@ -1,6 +1,20 @@
 Voraussetzungen zur Nutzung des ToolsLocker sind:
-* ToolsLocker Elektronik ist bestromt und hat Verbindung mit unserem SYMCON-Rechner
+* ToolsLocker Elektronik ist bestromt und hat Verbindung mit dem SYMCON-Rechner
+* der ToolsLocker ist generell freigegeben (kann ggf. komplett gesperrt werden)
 * Mitglied hat sich ordnungsgemäß an der Eingangstüre 'eingeloggt'
 * Mitglied  ist momentan an keiner anderen Maschine 'eingeloggt'
-* der ToolsLocker ist generell freigegeben (kann ggf. komplett gesperrt werden)
 * Mitglied ist für die entsprechenden Fächer freigegeben
+
+## Einloggen (RFID-Lesegerät 'schläft' Display ist dunkel und Taster-LED ist ROT)
+1. RFID-Chip langsam über dem Lesemodul hin und her bewegen, bis das RFID-Lesegerät aufwacht 
+2. wird eine gültige UID2 erkannt, schaltet die Taster-LED auf GRÜN und UID2, Datum, Uhrzeit & Hinweistext erscheinen auf dem Display
+3. Die Taster-LEDs links neben jeder Tür haben folgende Bedeutungen:
+   * _**aus**_ => Werkzeug/Maschine befindet sich im Fach
+   * _**an**_ => Fach ist für Benutzer gesperrt, da Werkzeug/Maschine bereits entnommen oder Mitglied nicht freigeschaltet für dieses Fach ist
+   * _**blinkt**_ => Inhalt wurde von gerade aktivem Mitglied entnommen
+4. Taster an gewünschtem Fach drücken
+   * Türe wird entriegelt und öffnet sich
+   * Werkzeuge, Maschine und Zubehör bitte **komplett** entnehmen oder
+   * Werkzeuge, Maschine und Zubehör bitte **komplett** zurücklegen
+5. Türe wieder schließen (langsam bis an den Anschlag drücken) - bleibt die Türe länger als x Minuten geöffnet, ertönt ein Alarmsignal
+6. Mitglied bleibt 'eingeloggt' bis der Taster auf dem Lesegerät gedrückt wird oder automatisch nach 15 Minuten
