@@ -14,6 +14,6 @@ Das Elektronikteam hat die letzten Wochen die Schaltung dazu entwickelt. Über I
 
 angesteuert. Alle Signale sind dabei mittels Optokopplern galvanisch zum/vom Prozessor getrennt.
 
-Geloggt werden die UID2, Datum/Zeit Entnahme, Datum/Zeit Rückgabe, Fachnummer(1 - 10) und Werkzeugbeschreibung
+Geloggt werden die UID2, Datum/Zeit Entnahme, Datum/Zeit Rückgabe, Nutzungsdauer, Fachnummer und Werkzeugname
 
 
