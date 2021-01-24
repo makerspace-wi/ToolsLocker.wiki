@@ -1,4 +1,4 @@
-Alle großen Maschinen im Makerspace weisen alle eine individuelle Zugangselektronik auf. Damit soll sicher gestellt werden, dass eine Nutzung nur nach Einweisung und Freigabe durch die Werkstattleitung möglich ist.
+Alle großen Maschinen im Makerspace weisen eine individuelle Zugangselektronik auf. Damit soll sicher gestellt werden, dass eine Nutzung nur nach Einweisung und Freigabe durch die Werkstattleitung möglich ist.
 
 Allerdings besitzen wir auch einige höherwertige Werkzeuge und Handmaschinen mit Zubehör die durch unsachgemäße Nutzung beschädigt und damit unbrauchbar werden können. Diese Geräte sollen in Zukunft besser geschützt und die Nutzung aufgezeichnet werden. Da sollen bestimmte Handmaschinen/Werkzeuge nur noch durch erfahrene Mitglieder nutzbar sein.    
 
