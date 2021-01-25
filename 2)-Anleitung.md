@@ -22,7 +22,7 @@ Voraussetzungen zur Nutzung des ToolsLocker sind:
 ### Hinweise:
 _In der Ruhe liegt die Kraft!_
 
-* Bitte den Fachtaster so lange gedrückt halten, bis sich die Türe öffnet. Die Taster werden zyklisch abgefragt und es kann dabei zu Verzögerungen kommen.
+* Bitte den Fachtaster so lange gedrückt halten, bis sich die Türe öffnet. Die Taster werden verzögert abgefragt.
 
 * Gelegentlich passiert es, dass sich das RFID-Lesegerät 'aufhängt' und nicht mehr reagiert, dann - **_und nur dann_** - bitte den kleinen roten RESET-Button an der Unterseite des RFID-Lesegerätes kurz drücken und abwarten, bis sich das Gerät wieder mit unserem SYMCON-Rechner verbunden hat.
 
