@@ -18,3 +18,10 @@ Voraussetzungen zur Nutzung des ToolsLocker sind:
    * Werkzeuge, Maschine und Zubehör bitte **komplett** zurücklegen
 5. Türe wieder schließen (langsam bis an den Anschlag drücken) - bleibt die Türe länger als 3 Minuten geöffnet, ertönt ein Alarmsignal
 6. Mitglied bleibt 'eingeloggt' (und für andere Maschinen gesperrt) bis der Taster auf dem Lesegerät gedrückt wird oder 'logout' automatisch nach 15 Minuten erfolgt
+
+### Hinweise:
+_In der Ruhe liegt die Kraft!_
+
+* Bitte den Fachtaster so lange gedrückt halten, bis sich die Türe öffnet. Die Taster werden zyklisch abgefragt und es kann dabei zu Verzögerungen kommen.
+
+* Gelegentlich passiert es, dass sich das RFID-Lesegerät 'aufhängt' und nicht mehr reagiert, dann - und nur dann - bitte den kleinen roten RESET-Button an der Unterseite des RFID-Lesegerätes kurz drücken und abwarten, bis sich das Gerät wieder mit unserem SYMCON-Rechner verbunden hat.
