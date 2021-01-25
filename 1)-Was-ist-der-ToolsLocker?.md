@@ -5,7 +5,11 @@ Allerdings besitzen wir auch einige höherwertige Werkzeuge und Handmaschinen mi
 Dies war die Geburtsstunde des ToolsLockers (oder auch 'TOLO'), einem Schrank mit insgesamt 10 Fächern - 2 davon mit doppelter Höhe. Die Türen der Fächer können nach Freigabe durch einen Administrator mittels des RFID-Chips geöffnet werden.
 
 Zum Einsatz kam ein alter Metallspind mit 12 Fächern, der gereinigt, grundiert und lackiert wurde. 4 Einzelfächer wurden zu 2 Fächern mit doppelter Höhe umgebaut. 
-Das Elektronikteam hat die letzten Wochen die Schaltung dazu entwickelt. Über I2C-Port Erweiterungsplatinen werden jetzt 
+Das Elektronikteam hat die letzten Wochen die Schaltung dazu entwickelt. 
+
+![tolo_elektronik](https://user-images.githubusercontent.com/42463588/105688115-82d81900-5ef9-11eb-8856-f28a83587678.jpg)
+
+Über I2C-Port Erweiterungsplatinen werden jetzt 
 
 * 10 LED-Taster abgefragt 
 * 10 LEDs in den Tastern gesteuert (an, aus & blinken) 
