@@ -16,5 +16,5 @@ Voraussetzungen zur Nutzung des ToolsLocker sind:
    * Türe wird entriegelt und öffnet sich
    * Werkzeuge, Maschine und Zubehör bitte **komplett** entnehmen oder
    * Werkzeuge, Maschine und Zubehör bitte **komplett** zurücklegen
-5. Türe wieder schließen (langsam bis an den Anschlag drücken) - bleibt die Türe länger als x Minuten geöffnet, ertönt ein Alarmsignal
+5. Türe wieder schließen (langsam bis an den Anschlag drücken) - bleibt die Türe länger als 3 Minuten geöffnet, ertönt ein Alarmsignal
 6. Mitglied bleibt 'eingeloggt' (und für andere Maschinen gesperrt) bis der Taster auf dem Lesegerät gedrückt wird oder 'logout' automatisch nach 15 Minuten erfolgt
