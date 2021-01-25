@@ -11,12 +11,12 @@ Das Elektronikteam hat die letzten Wochen die Schaltung dazu entwickelt.
 
 Über I2C-Port Erweiterungsplatinen werden jetzt 
 
-* 10 LED-Taster abgefragt 
-* 10 LEDs in den Tastern gesteuert (an, aus & blinken) 
-* 10 Türzustandsschalter abgefragt (geschlossen/offen), sowie
-* 10 elektromagnetische Schlösser 
+* 10 (von 12 möglichen) LED-Taster abgefragt 
+* 10 (von 12 möglichen) LEDs in den Tastern gesteuert (an, aus & blinken) 
+* 10 (von 12 möglichen) Türzustandsschalter abgefragt (geschlossen/offen), sowie
+* 10 (von 12 möglichen) elektromagnetische Schlösser angesteuert
 
-angesteuert. Alle Signale sind dabei mittels Optokopplern galvanisch zum/vom Prozessor getrennt.
+Alle Signale sind dabei mittels Optokopplern galvanisch zum/vom Prozessor getrennt.
 
 Geloggt werden die UID2, Datum/Zeit Entnahme, Datum/Zeit Rückgabe, Nutzungsdauer, Fachnummer und Werkzeugname
 
